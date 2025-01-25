@@ -1,1 +1,0 @@
-**nteligência Artificial**
