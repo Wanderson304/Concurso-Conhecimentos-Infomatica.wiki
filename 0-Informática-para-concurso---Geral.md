@@ -16,5 +16,7 @@
 [REVISÃO GERAL | INFORMÁTICA PARA CONCURSOS 2024](https://www.youtube.com/watch?v=V7FRv91NZMc) <br>
 [Como Acertar a Maioria das Questões de Informática para Concursos](https://www.youtube.com/watch?v=wNIc5AG_Sw8) <br>
 [Aula de exercícios AOCP - Word e Excel - Estratégia](https://www.youtube.com/watch?v=WpQKyyUKiXc) <br>
+[Simulado ACS Agente Comunitário de Saúde Questões de Informática Prefeitura de Belford Roxo](https://www.youtube.com/watch?v=gIXBEWMl52o) <br>
+[60 Questões de Word 2016 e 365 Simulado de Informática](https://www.youtube.com/watch?v=6SR5_OxziQ8) <br>
 
 [Detonando a Área de T.I](https://www.youtube.com/watch?v=Z92h1Xn1B5s&list=PLva2C7MtgiEdf3of8O2srcidnDDcKmo1Y) - [[Neilane não precisa fazer esse curso]]<br>
