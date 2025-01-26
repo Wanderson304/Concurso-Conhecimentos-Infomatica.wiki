@@ -19,4 +19,6 @@
 [Simulado ACS Agente Comunitário de Saúde Questões de Informática Prefeitura de Belford Roxo](https://www.youtube.com/watch?v=gIXBEWMl52o) <br>
 [60 Questões de Word 2016 e 365 Simulado de Informática](https://www.youtube.com/watch?v=6SR5_OxziQ8) <br>
 
+[[Quando terminar o cursos acima você deve fazer essa matéria na apostila]]
+
 [Detonando a Área de T.I](https://www.youtube.com/watch?v=Z92h1Xn1B5s&list=PLva2C7MtgiEdf3of8O2srcidnDDcKmo1Y) - [[Neilane não precisa fazer esse curso]]<br>
